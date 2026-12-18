@@ -1,0 +1,4 @@
+opencv-python>=4.9.0
+mediapipe>=1.4.0
+numpy>=1.26.0
+pycaw>=20260927; platform_system == "Windows"
